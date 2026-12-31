@@ -1,6 +1,6 @@
 {
- "versionCode": 8,
- "versionName": "1.8",
+ "versionCode": 9,
+ "versionName": "1.9",
  "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
- "notes": "Synchronisation zwischen Handy und Tablet (Menü → Synchronisation), verschlüsselt."
+ "notes": "Helles und dunkles Design, kein weißer Balken mehr, Kalender auf dem Handy besser lesbar."
 }

@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.5",
+ "versionCode": 6,
+ "versionName": "1.6",
  "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
- "notes": "Menü unten, drei Startbildschirm-Widgets (Dienst heute, Heute+Saldo+Urlaub, Woche)."
+ "notes": "Update lädt jetzt direkt in der App und startet die Installation. Menü unten, Widgets."
 }

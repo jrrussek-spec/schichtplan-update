@@ -1,6 +1,6 @@
 {
- "versionCode": 7,
- "versionName": "1.7",
+ "versionCode": 8,
+ "versionName": "1.8",
  "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
- "notes": "Neues Seitenmenü links über die drei Striche."
+ "notes": "Synchronisation zwischen Handy und Tablet (Menü → Synchronisation), verschlüsselt."
 }

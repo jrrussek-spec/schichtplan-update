@@ -1,6 +1,6 @@
 {
- "versionCode": 11,
- "versionName": "1.11",
- "url": "https://raw.githubusercontent.com/jrrussek-spec/schichtplan-update/65a6c7791bed8fe74b137126552e6167255ab304/SchichtPlan.apk",
- "notes": "Widgets: Deckkraft und helles/dunkles Design einstellbar."
+ "versionCode": 12,
+ "versionName": "1.12",
+ "url": "https://raw.githubusercontent.com/jrrussek-spec/schichtplan-update/efc9c92613dc8450b149bed25e8d5c049faa1abb/SchichtPlan.apk",
+ "notes": "Karten auf der Startseite führen jetzt direkt zum passenden Bereich oder Tag."
 }

@@ -1,6 +1,6 @@
 {
- "versionCode": 6,
- "versionName": "1.6",
+ "versionCode": 7,
+ "versionName": "1.7",
  "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
- "notes": "Update lädt jetzt direkt in der App und startet die Installation. Menü unten, Widgets."
+ "notes": "Neues Seitenmenü links über die drei Striche."
 }

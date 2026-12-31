@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.4",
-  "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
-  "notes": "Neue Oberfläche mit Menüleiste, Widgets, größerer Darstellung und Abrechnung eintragen."
+ "versionCode": 5,
+ "versionName": "1.5",
+ "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
+ "notes": "Menü unten, drei Startbildschirm-Widgets (Dienst heute, Heute+Saldo+Urlaub, Woche)."
 }

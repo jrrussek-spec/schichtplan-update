@@ -1,6 +1,6 @@
 {
- "versionCode": 9,
- "versionName": "1.9",
+ "versionCode": 10,
+ "versionName": "1.10",
  "url": "https://github.com/jrrussek-spec/schichtplan-update/raw/main/SchichtPlan.apk",
- "notes": "Helles und dunkles Design, kein weißer Balken mehr, Kalender auf dem Handy besser lesbar."
+ "notes": "Jahreswechsel springt zum heutigen Tag bzw. zum Januar, heutiger Tag im Kalender markiert."
 }
